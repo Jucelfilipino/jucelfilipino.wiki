@@ -1,0 +1,2 @@
+Welcome to the jucelfilipino wiki!
+Hi I'm Jucel Jade Udan I have a 3 siblings and their name is Joyce Udan,Jasmine Udan,and my twin Jaeda Udan and ,Joyce love Adriana Grande so much,we all born in Philippines and we just move in America in Michigan because my grandpa petion me and my family,and I was born September 17,2007 
